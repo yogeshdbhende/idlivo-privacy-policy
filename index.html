@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Privacy policy for Idlivo – Smart Tab & Memory Manager Chrome extension.">
+  <title>Privacy Policy | Idlivo</title>
+  <style>
+    :root{color-scheme:light;--ink:#17231d;--muted:#617067;--green:#b8f36a;--line:#e3e9e4;--paper:#fff;--bg:#f5f8f5}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    header{background:#101b15;color:#f5fff7;padding:42px 22px}header .wrap,main{max-width:820px;margin:auto}
+    .brand{display:inline-flex;align-items:center;gap:10px;font-weight:750;letter-spacing:.2px}.mark{width:12px;height:12px;border-radius:4px;background:var(--green);display:inline-block}
+    h1{font-size:clamp(2rem,5vw,2.7rem);line-height:1.15;margin:25px 0 8px}header p{margin:0;color:#c1cec4}
+    main{padding:30px 22px 60px}.meta{color:var(--muted);font-size:.93rem;margin-bottom:24px}
+    article{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,38px);box-shadow:0 8px 30px rgba(22,42,29,.04)}
+    h2{font-size:1.15rem;line-height:1.35;margin:28px 0 8px}h2:first-child{margin-top:0}p{margin:8px 0 12px}ul{padding-left:22px}li{padding-left:3px;margin:5px 0}
+    a{color:#315f2b;text-underline-offset:3px}.contact{background:#f2f8ed;border:1px solid #dcebd1;padding:16px 18px;border-radius:12px}
+    footer{text-align:center;color:var(--muted);font-size:.86rem;padding:22px}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><div class="brand"><span class="mark"></span> IDLIVO</div><h1>Privacy Policy</h1><p>Smart Tab &amp; Memory Manager</p></div></header>
+<main><div class="meta">Effective date: 31 December 2026 · Applies to Idlivo v0.2.2</div><article>
+<h2>1. Overview</h2><p>Idlivo is a Chrome extension that helps users manage inactive browser tabs using Chrome's native tab-discarding functionality and settings chosen by the user. An Idlivo account is not required.</p><p>Idlivo is designed to process the information required for tab management locally in the user's browser. This policy describes the information the extension accesses and stores in version 0.2.2.</p>
+<h2>2. Information the extension accesses</h2><p>To provide its features, Idlivo accesses information made available by Chrome:</p><ul><li><strong>Tab URLs:</strong> Read locally to identify website domains and apply the user's protected-website and priority-discard rules. The <code>tabs</code> permission may also make tab titles available to the extension, but the current tab-management logic does not use page titles.</li><li><strong>Tab state:</strong> Whether a tab is active, pinned, audible, loading or already discarded, so Idlivo can avoid discarding tabs that should be protected.</li><li><strong>Tab identifiers and window identifiers:</strong> Used locally to associate tab activity timestamps with tabs and windows.</li><li><strong>User settings:</strong> Whether automatic tab care is enabled, the selected inactivity period, and the user's website rules.</li></ul><p>Idlivo does not read page contents, form entries, passwords or the text of websites.</p>
+<h2>3. Information stored locally</h2><p>Idlivo uses Chrome's <code>chrome.storage.local</code> API to store:</p><ul><li>Automatic tab-care settings and the selected inactivity period.</li><li>Protected-website and priority-discard domain rules.</li><li>Local tab-activity timestamps and tab/window identifiers needed to determine inactivity.</li></ul><p>This information is stored in the browser profile on the user's device. The current version does not intentionally save tab URLs, page titles or page contents as a browsing-history record.</p>
+<h2>4. How information is used</h2><p>The information described above is used only to operate Idlivo's tab-management features: determine inactivity, apply website rules, check tab safety conditions, discard eligible tabs, and retain the user's settings.</p>
+<h2>5. Sharing, analytics and network transmission</h2><p>The current Idlivo v0.2.2 source package contains no intentional analytics, advertising trackers, third-party analytics integrations or code that uploads tab information to an external server. The extension does not require an account or cloud storage to provide its tab-management features.</p><p>Idlivo does not sell users' browsing information. This statement describes the current extension package and may be revised if future versions add functionality or change data practices.</p>
+<h2>6. Chrome permissions</h2><ul><li><strong>Storage:</strong> Saves settings, website rules and local tab-activity state.</li><li><strong>Alarms:</strong> Schedules periodic checks for automatic tab management.</li><li><strong>Tabs:</strong> Reads tab state and URLs locally to match website rules and check whether a tab can safely be discarded.</li></ul><p>Idlivo does not request host permissions.</p>
+<h2>7. User choices and deletion</h2><p>Users can turn automatic tab care on or off, change the inactivity period, and add or remove website rules in the extension. Users can remove Idlivo through Chrome's extension management page. Chrome manages removal of extension-local data when an extension is uninstalled.</p>
+<h2>8. Security</h2><p>Idlivo is designed to minimise the information it accesses and keep the information needed for its features on the user's device. No software can guarantee absolute security. Users should keep Chrome and their operating system up to date.</p>
+<h2>9. Children's privacy</h2><p>Idlivo is a general-purpose browser utility and is not designed to collect personal information from children. It does not provide an account or data-submission feature.</p>
+<h2>10. Changes to this policy</h2><p>This policy may be updated if Idlivo's functionality, permissions or data practices change. The effective date at the top will be updated when a revised policy is published.</p>
+<h2>11. Contact</h2><div class="contact">For questions about this policy or Idlivo's privacy practices, contact:<br><strong>Email:</strong> <a href="mailto:yogeshdbhende@gmail.com">yogeshdbhende@gmail.com</a></div>
+</article></main><footer>© 2026 Idlivo · Privacy-first tab management</footer>
+</body></html>
