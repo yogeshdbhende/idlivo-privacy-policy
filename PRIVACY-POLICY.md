@@ -41,6 +41,11 @@ The current Idlivo v0.2.2 source package contains no intentional analytics, adve
 
 Idlivo does not sell users' browsing information. This statement describes the current extension package and may be revised if future versions add functionality or change data practices.
 
+
+## Chrome Web Store Limited Use disclosure
+
+Idlivo's use of information received through Chrome APIs is limited to providing the extension's disclosed tab-management purpose and related operational functions. This information is not used or transferred for advertising, sale, creditworthiness or unrelated purposes. Idlivo's handling of this information complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.
+
 ## 6. Chrome permissions
 
 - **Storage:** Saves settings, website rules and local tab-activity state.
